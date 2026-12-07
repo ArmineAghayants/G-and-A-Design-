@@ -17,7 +17,6 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);overfl
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 
-/* ---------- NAV (anima-style glass bar) ---------- */
 header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
 header.scrolled{background:rgba(6,11,22,.75);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
 nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1280px;margin:0 auto}
@@ -31,7 +30,6 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 2
 .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--glass)}
 .btn-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
 
-/* ---------- HERO ---------- */
 .hero{position:relative;padding:150px 0 90px;background:
   radial-gradient(900px 500px at 80% 10%,rgba(56,189,248,.12),transparent 60%),
   radial-gradient(700px 500px at 10% 90%,rgba(255,176,32,.10),transparent 60%)}
@@ -48,7 +46,6 @@ h1{font-size:clamp(2.6rem,5.6vw,4.4rem);line-height:1.04;font-weight:900;letter-
 .stat b{font-size:1.7rem;font-weight:800;display:block}
 .stat span{color:var(--muted);font-size:.82rem}
 
-/* ---------- ANIMATED SOLAR PANEL ---------- */
 .stage{position:relative;height:460px;perspective:1000px}
 .sun{position:absolute;top:8px;right:20px;width:74px;height:74px;border-radius:50%;
   background:radial-gradient(circle,#fff6d8,var(--amber) 55%,var(--amber2));
@@ -72,7 +69,6 @@ h1{font-size:clamp(2.6rem,5.6vw,4.4rem);line-height:1.04;font-weight:900;letter-
   box-shadow:0 0 16px rgba(56,189,248,.55),inset 0 0 10px rgba(255,215,106,.35)}
 .panel-label{position:absolute;left:6%;bottom:6px;color:var(--muted);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 
-/* ---------- SECTIONS ---------- */
 section{padding:90px 0}
 .sec-head{margin-bottom:48px}
 .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.02em}
@@ -86,7 +82,6 @@ section{padding:90px 0}
 .card h3{font-size:1.15rem;margin-bottom:10px}
 .card p{color:var(--muted);font-size:.92rem;line-height:1.6}
 
-/* gallery */
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;
   background:linear-gradient(160deg,#12233d,#0a1526)}
@@ -94,9 +89,7 @@ section{padding:90px 0}
 .shot:hover img{transform:scale(1.07)}
 .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px;font-size:.85rem;font-weight:600;
   background:linear-gradient(transparent,rgba(4,8,16,.92))}
-.ph{display:grid;place-items:center;height:100%;color:var(--muted);font-size:.8rem;text-align:center;padding:10px}
 
-/* blueprint */
 .blue-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
 .blue-svg{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
 .blue-svg path,.blue-svg line,.blue-svg rect,.blue-svg polygon,.blue-svg circle{
@@ -108,7 +101,6 @@ section{padding:90px 0}
 .checks li{display:flex;gap:12px;color:var(--muted)}
 .checks li::before{content:"✓";color:var(--amber);font-weight:800}
 
-/* CTA band */
 .band{border-radius:22px;padding:60px 40px;text-align:center;
   background:linear-gradient(120deg,rgba(255,176,32,.16),rgba(56,189,248,.14));border:1px solid var(--line)}
 .band h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800}
@@ -117,7 +109,6 @@ section{padding:90px 0}
 footer{border-top:1px solid var(--line);padding:50px 0;color:var(--muted);font-size:.88rem}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
-/* reveal on scroll */
 .reveal{opacity:0;transform:translateY(34px);transition:.7s ease}
 .reveal.visible{opacity:1;transform:none}
 
@@ -143,14 +134,12 @@ footer{border-top:1px solid var(--line);padding:50px 0;color:var(--muted);font-s
   </nav>
 </header>
 
-<!-- HERO with animated solar cells -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
       <span class="badge"><span class="dot"></span> Solar design & installation</span>
       <h1>Powering the Future with <span class="grad">Smart Solar Design.</span></h1>
-      <p>G and A Design delivers premium solar module installations, roof engineering and
-         precision CAD blueprints for homes and businesses.</p>
+      <p>G and A Design delivers premium solar module installations, roof engineering and precision CAD blueprints for homes and businesses.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#solutions">Explore Solutions</a>
         <a class="btn btn-ghost" href="#installations">View Projects</a>
@@ -174,7 +163,6 @@ footer{border-top:1px solid var(--line);padding:50px 0;color:var(--muted);font-s
   </div>
 </section>
 
-<!-- SOLUTIONS -->
 <section id="solutions">
   <div class="wrap">
     <div class="sec-head reveal"><h2>Our Expertise</h2>
@@ -190,21 +178,31 @@ footer{border-top:1px solid var(--line);padding:50px 0;color:var(--muted);font-s
   </div>
 </section>
 
-<!-- INSTALLATIONS GALLERY — drop your photos into ./assets/ -->
 <section id="installations">
   <div class="wrap">
     <div class="sec-head reveal"><h2>Recent Roof Installations</h2>
       <p>Real projects by G and A Design.</p></div>
     <div class="gallery">
-      <figure class="shot reveal"><img src="assets/roof-residential.jpg" alt="Residential tile roof with solar modules" onerror="this.outerHTML='<div class=ph>Residential tile roof — add photo: assets/roof-residential.jpg</div>'"><figcaption>Residential Tile Roof</figcaption></figure>
-      <figure class="shot reveal"><img src="assets/roof-commercial.jpg" alt="Commercial flat roof array" onerror="this.outerHTML='<div class=ph>Commercial flat roof — add photo: assets/roof-commercial.jpg</div>'"><figcaption>Commercial Flat Roof</figcaption></figure>
-      <figure class="shot reveal"><img src="assets/roof-metal.jpg" alt="Metal roof integration" onerror="this.outerHTML='<div class=ph>Metal roof — add photo: assets/roof-metal.jpg</div>'"><figcaption>Metal Roof Integration</figcaption></figure>
-      <figure class="shot reveal"><img src="assets/cells-macro.jpg" alt="Solar module cells close-up" onerror="this.outerHTML='<div class=ph>Module cells — add photo: assets/cells-macro.jpg</div>'"><figcaption>Module Cell Detail</figcaption></figure>
+      <figure class="shot reveal">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Residential tile roof with solar modules">
+        <figcaption>Residential Tile Roof</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800&q=80" alt="Commercial flat roof array">
+        <figcaption>Commercial Flat Roof</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800&q=80" alt="Metal roof integration">
+        <figcaption>Metal Roof Integration</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80" alt="Solar module cells close-up">
+        <figcaption>Module Cell Detail</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- BLUEPRINTS with self-drawing SVG -->
 <section id="blueprints">
   <div class="wrap blue-grid reveal">
     <svg class="blue-svg" viewBox="0 0 520 340">
@@ -251,26 +249,21 @@ footer{border-top:1px solid var(--line);padding:50px 0;color:var(--muted);font-s
 </div></footer>
 
 <script>
-/* 1 — Build the animated solar cells */
 const grid=document.getElementById('cellGrid'),ROWS=6,COLS=10,cells=[];
 for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){
   const d=document.createElement('div');d.className='cell';d.dataset.d=r+c;
   grid.appendChild(d);cells.push(d);
 }
-/* cells "install" one by one */
 cells.forEach((el,i)=>setTimeout(()=>el.classList.add('in'),300+i*38));
-/* diagonal light wave sweeps across the module */
 let phase=0;const maxD=ROWS+COLS-2;
 setInterval(()=>{phase=(phase+1)%(maxD+1);
   cells.forEach(el=>el.classList.toggle('lit',+el.dataset.d===phase));},140);
 
-/* 2 — Reveal on scroll + trigger blueprint drawing */
 const io=new IntersectionObserver(e=>e.forEach(x=>{
   if(x.isIntersecting){x.target.classList.add('visible');io.unobserve(x.target);}
 }),{threshold:.18});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-/* 3 — Count-up stats */
 document.querySelectorAll('[data-count]').forEach(el=>{
   const end=+el.dataset.count,suf=el.dataset.suffix||'';let t0;
   const run=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1600,1);
@@ -279,7 +272,6 @@ document.querySelectorAll('[data-count]').forEach(el=>{
   new IntersectionObserver(e=>e[0].isIntersecting&&requestAnimationFrame(run),{once:true}).observe(el);
 });
 
-/* 4 — Glass nav on scroll */
 addEventListener('scroll',()=>document.getElementById('hdr')
   .classList.toggle('scrolled',scrollY>30));
 </script>
